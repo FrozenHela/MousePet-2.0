@@ -1,0 +1,10 @@
+.DS_Store
+dist/
+*.zip
+*.app/
+*.dSYM/
+.vs/
+*.user
+*.suo
+Windows/bin/
+Windows/obj/
